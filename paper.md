@@ -12,28 +12,32 @@ tags:
 
 authors:
   - name: 'Rachel Torres'
+    orcid: 0000-0003-0076-0280
     affiliation: '1'
   - name: 'Georgia Smies'
     affiliation: '2'
   - name: 'Jason McLachlan'
+    orcid: 0000-0001-6771-0304
     affiliation: '3'
   - name: 'Sean Dorr'
+    orcid: 0009-0009-8011-1125
     affiliation: '4'
-  - name: 'Victoria Thompson' 
+  - name: 'Victoria Thomson' 
     affiliation: '5'
 
     
 affiliations:
-  - name: 'California State Polytechnic Humboldt'
+  - name: 'California State Polytechnic University, Humboldt'
     index: '1'
   - name: 'Salish Kootenai College'
     index: '2'
   - name: 'University of Notre Dame'
     index: '3'
-  - name: 'University of Minnesota'
+  - name: 'University of Minnesota - Twin Cities'
     index: '4'
-  - name: 'Albert Einstein Distinguished Educator Fellowship | USGS'
+  - name: 'Albert Einstein Distinguished Educator Fellowship, USGS'
     index: '5' 
+
 
 
 date: "July 2025"
@@ -46,7 +50,7 @@ Four modules were created for teaching and learning introductory environmental d
 
 # Story
 
-The EPA is the single biggest funder of Tribal water quality programs and Tribes often hire consultants because they do not have staff trained in data analysis. As a result, funds that should stay on the Reservation often flow outward and at greatly inflated costs. These modules were built for a course at a Tribal college, and aim to bridge the gap to train students in environmental data analysis. 
+The Environmental Protection Agency (EPA) is the single biggest funder of Tribal water quality programs and Tribes often hire consultants because they do not have staff trained in data analysis. As a result, funds that should stay on the Reservation often flow outward and at greatly inflated costs. These modules, based on a course taught at Salish Kootenai College, aim to address this challenge by training Tribal college students in environmental data analysis.
 
 ## EPA Reporting Requirements
 
@@ -56,9 +60,9 @@ The EPA has been coordinating with Tribal programs since 1973 to strengthen envi
 
 Today, many Tribes have not analyzed their long-term datasets for trends because they lack the analysis capacity. This is a serious limitation, as there may not be awareness of environmental changes occurring within streams. Often, water quality program employees have frequent staff turnovers and long-term familiarity with streams and rivers is not ‘baked’ into the program. Tribes with decades of natural resources monitoring experience may lack the ability to communicate what they intrinsically understand because they lack the data analysis training. For instance, consultants who had experience working with Tribal natural resource programs observed that water temperature had increased by an average 6 degrees Fahrenheit since 2000. This finding coupled with Tribal fisheries data indicated water quality effects on changes in the local fishery. This provided powerful information for management decisions.
 
-Further, Tribes do not have tools that allow them to evaluate their surface waters based upon what is important to them culturally and spiritually. The EPA asks only for quantitative analysis of measured parameters. Sites that have ‘good’ water quality based upon these parameters are given priority from a management perspective. This analysis does not address what many consider to be the 5 pillars of Traditional Ecological Knowledge (native language preservation, traditional food gathering, traditional medicine, cultural practices, spiritual practices, and some would add food sovereignty). As a result, Tribes do not have a means to communicate to the EPA what is important to them and sites that are important culturally may not be given the same protection as those that are assessed using only quantitative assessment of physical variables. In short, western scientific approaches fail to embrace the native world view.
+Further, Tribes do not have tools that allow them to evaluate their surface waters based upon what is important to them culturally and spiritually. The EPA asks only for quantitative analysis of measured parameters. Sites that have ‘good’ water quality based upon these parameters are given priority from a management perspective. This analysis does not address what many consider to be the 5 pillars of Traditional Ecological Knowledge (TEK): native language preservation, traditional food gathering, traditional medicine, cultural practices, spiritual practices, and some would add food sovereignty [@nelson_traditional_2018]. As a result, Tribes do not have a means to communicate to the EPA what is important to them and sites that are important culturally may not be given the same protection as those that are assessed using only quantitative assessment of physical variables. In short, western scientific approaches fail to embrace the native world view.
 
-In 2021, Salish Kootenai College's Wildlife and Fisheries Department began teaching an Introduction to R statistical analysis course to help Tribal students use R software to evaluate datasets commonly managed by Tribal environmental programs. At the time, existing textbooks and online teaching tools did not include content that addressed the unique data science approaches needed by Tribes. To bridge the gap in instruction, data scientists at the University of Notre Dame partnered with Salish Kootenai College educators to develop R data analysis modules tailored to Tribal data management needs. The modules are based on a fictional tribe called the K’avi. We needed the tribe to be fictional because we did not want to focus on any singular indigenous groups. The location is also fictional, but representative of a place with ample surface water, a high elevation stream network fed by glaciers with wetlands and a lake. Data is similar to data that has been collected in Western Montana, but for the purpose of these activities, we use ‘dummy’ data created for these modules.
+In 2021, Salish Kootenai College's Wildlife and Fisheries Department began teaching an Introduction to R statistical analysis course to help Tribal students use R software to evaluate datasets commonly managed by Tribal environmental programs. At the time, existing textbooks and online teaching tools did not include content that addressed the unique data science approaches needed by Tribes. To bridge the gap in instruction, data scientists at the University of Notre Dame partnered with Salish Kootenai College educators to develop R data analysis modules tailored to Tribal data management needs. The modules are based on a fictional tribe called the K’avi. We needed the tribe to be fictional because we did not want to focus on any singular indigenous groups. The location is also fictional, but representative of a place with ample surface water, a high elevation stream network fed by glaciers with wetlands and a lake. Data is similar to data that has been collected in Western Montana, but for the purpose of these activities, we use simulated data created for these modules.
 
 
 # Statement of Need:
@@ -71,9 +75,9 @@ This content can be used by other instructors or learners that want an introduct
 
 -   The story behind the fictional tribe used in the modules, and content on water quality data, was originally developed for day-long workshops at two conferences where the majority of students attending identified as Native American: The Geoscience Alliance in 2022 and the American Indian Higher Education Consortium (AIHEC) Annual Meeting in 2024.
 
--   Modules 1-3 were used as labs in a lower-division 'Introduction to R' statistics course in the Wildlife and Fisheries Department at Salish Kootenai College, during Winter quarter 2024 and 2025. The class met for 2 hours a week over the course of a 10 quarter. At the beginning of each meeting there was instruction and discussion about the story in the module, followed by the second half of class where students worked collaboratively in R. At times, the beginning of sessions took an hour to support students in downloading files, importing data, and understanding the syntax of R. In 2025 they moved to JupyterHub which shortened the startup time. Students were also given weekly homework assignments relating to parts of the modules to provide more practice time. 
+-   Modules 1-3 were used as labs in a lower-division 'Introduction to R' statistics course in the Wildlife and Fisheries Department at Salish Kootenai College, during Winter quarter 2024 and 2025. The class met for 2 hours a week over the course of a 10 week quarter. At the beginning of each meeting there was instruction and discussion about the story in the module, followed by the second half of class where students worked collaboratively in R. At times, the beginning of sessions took an hour to support students in downloading files, importing data, and understanding the syntax of R. In 2025 they moved to JupyterHub which shortened the startup time. Students were also given weekly homework assignments relating to parts of the modules to provide more practice time. 
 
--   Module 4 has not been used for a lab in the statistics course, but was adjusted for use as an exam. It was used in a data visualization workshop in R for a small group of undergraduate STEM students at Cal Poly Humboldt.
+-   Module 4 has not been used for a lab in the statistics course, but was adjusted for use as an exam. It was used in a data visualization workshop in R for a small group of undergraduate STEM students at California State Polytechnic University, Humboldt.
 
 # Description of modules
 
